@@ -23,3 +23,7 @@ Charting
 Future improvements
 * Feeding static info (team size, cost functions)
 * Cost of delay, classes of services?
+
+Reference material
+* David Anderson Kanban book
+* https://www.apa.org/research/action/multitask
