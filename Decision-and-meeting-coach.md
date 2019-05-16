@@ -9,6 +9,7 @@ Such factors may be
 * Worry motivated vs goal motivated
 * Timeliness, urgency or not (not to be considered now)
 * Emotionally biased vs objective/clear headed
+* Actionable versus theoretical or academic
 
 Other factors
 * Possible hidden agenda, politically motivated
