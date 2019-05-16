@@ -7,6 +7,12 @@ Such factors may be
 * Value of topic or not valuable (wasteful, not worth our time)
 * Timeliness, urgency or not (not to be considered now)
 
+Other factors
+* Possible hidden agenda, politically motivated
+* Force-fullness, overly decisive, emotional - difficult to challenge (disagree)
+* Openness, hears other opinions, listens
+
+
 In order to give value, the factors have to be attached to the person over time?
 Is there any value in weighted ratings in one session/meeting?
 
