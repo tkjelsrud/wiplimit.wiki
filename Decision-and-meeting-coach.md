@@ -25,4 +25,5 @@ Potential Implementation
 1. Anonymous logon (random uuid) to pre agreed URL (context)
 2. UX that shows tags available to weight, each tag has sub tags (weight)
 3. If a tag and weight is selected, its stored to the context (with timestamp)
-4. At the end of session, a summary of the tags and weight is shown to all participants (not available during)
+4. A new topic can be added to the timeline to signal different topics or speakers
+5. At the end of session, a summary of the tags and weight is shown to all participants (not available during)
