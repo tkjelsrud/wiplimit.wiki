@@ -21,6 +21,8 @@ Basic human emotions: happiness, sadness, fear, disgust, anger, surprise
 In order to give value, the factors have to be attached to the person over time?
 Is there any value in weighted ratings in one session/meeting?
 
+If a meeting topic has clear argument, the person who is arguing has to be tagged as a separate topic (or sub topic) so that tags are either directed towards the presenter or the arguer.
+
 What research and patterns can be used (reinventing wheels)
 
 Potential Implementation
@@ -29,6 +31,7 @@ Potential Implementation
 3. If a tag and weight is selected, its stored to the context (with timestamp)
 4. A new topic can be added to the timeline to signal different topics or speakers
 5. At the end of session, a summary of the tags and weight is shown to all participants (not available during)
+5b. An optional visual timeline of the topics and tags
 
 Tech stuff
 * Re use the ..
