@@ -6,3 +6,8 @@ Such factors may be
 * Truth-fullness, fact-fullness, accuracy or lack of such
 * Value of topic or not valuable (wasteful, not worth our time)
 * Timeliness, urgency or not (not to be considered now)
+
+In order to give value, the factors have to be attached to the person over time?
+Is there any value in weighted ratings in one session/meeting?
+
+What research and patterns can be used (reinventing wheels)
