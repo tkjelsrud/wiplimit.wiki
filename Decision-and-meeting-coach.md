@@ -6,7 +6,7 @@ Such factors may be
 * Truth-fullness, fact-fullness, accuracy or lack of such
 * Value of topic or not valuable (wasteful, not worth our time)
 * Egoistically motivated versus collectively motivated
-* Worry motivated vs goal motivated
+* Worry (over preperation) vs recklessness
 * Timeliness, urgency or not (not to be considered now)
 * Emotionally biased vs objective/clear headed
 * Actionable versus theoretical or academic
