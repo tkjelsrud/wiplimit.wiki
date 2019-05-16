@@ -16,8 +16,13 @@ Other factors
 * Force-fullness, overly decisive, emotional - difficult to challenge (disagree)
 * Openness, hears other opinions, listens
 
-
 In order to give value, the factors have to be attached to the person over time?
 Is there any value in weighted ratings in one session/meeting?
 
 What research and patterns can be used (reinventing wheels)
+
+Potential Implementation
+1. Anonymous logon (random uuid) to pre agreed URL (context)
+2. UX that shows tags available to weight, each tag has sub tags (weight)
+3. If a tag and weight is selected, its stored to the context (with timestamp)
+4. At the end of session, a summary of the tags and weight is shown to all participants (not available during)
